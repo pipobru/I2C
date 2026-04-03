@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"name": "ICM20948_I2C",
+			"path": "ICM20948_I2C"
+		}
+	],
+	"settings": {}
+}
